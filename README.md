@@ -50,12 +50,21 @@ Implemented Room database migration from version 1 to version 2 to add a creatio
 ### 4. Delete Confirmation
 ![Delete Confirmation](screenshots/delete-confirmation.png)
 
-## Installation
+## Download and Installation
 
-1. Clone this repository.
-2. Open the project in Android Studio.
-3. Allow Gradle to sync.
-4. Run the application on an Android device or emulator.
+### Download APK
+
+**[⬇️ Download MyNotes v1.0.0](https://github.com/adhimmar/MyNotes-Task2/releases/tag/v1.0.0)**
+
+### Installation Steps
+
+1. Click the download link above.
+2. Download `app-debug.apk` from the Assets section.
+3. Open the downloaded APK on your Android device.
+4. Allow installation from this source if prompted.
+5. Install and enjoy MyNotes!
+
+**Note:** This is the first release of MyNotes.
 
 ## Future Improvements
 
